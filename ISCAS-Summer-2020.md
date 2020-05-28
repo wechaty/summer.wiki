@@ -26,3 +26,5 @@
 ### 项目的奖金额度是多少？
 
 项目难度分为高、中、低三档，对应税前奖金分别为高（12000 元）、中（9000 元）、低（6000 元）。
+
+> Credit: [Casbin Summer 2020](https://github.com/casbin/Summer2020)
